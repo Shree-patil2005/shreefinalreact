@@ -18,7 +18,7 @@ function App() {
           <input name="Enter you name" placeholder="Please enter your name"></input><br></br>
           <label>Enter your address</label><br></br>
           <input name="Enter your address" placeholder="Please enter your address"></input><br></br>
-          <button className="bg-orage-500" onclick={handlesubmit}Submit></button>
+          <button className="bg-orage-500" onclick={handlesubmit}>button</button>
         </form>
       </div>
       <footer className="text-center text-bold bg-orange-400">This is copyright for reatapp</footer>
